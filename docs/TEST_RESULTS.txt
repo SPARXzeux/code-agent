@@ -1,0 +1,50 @@
+Architecture Code Agent verification — 19 December 2026
+Python agent tests:
+test_bad_input (test_agent.AgentTests.test_bad_input) ... ok
+test_bad_paths (test_agent.AgentTests.test_bad_paths) ... ok
+test_cancelled (test_agent.AgentTests.test_cancelled) ... ok
+test_fresh_run_directories (test_agent.AgentTests.test_fresh_run_directories) ... ok
+test_inputs (test_agent.AgentTests.test_inputs) ... ok
+test_invalid_api_key (test_agent.AgentTests.test_invalid_api_key) ... ok
+test_loop_repairs_and_completes (test_agent.AgentTests.test_loop_repairs_and_completes) ... ok
+test_model_cannot_finish_early (test_agent.AgentTests.test_model_cannot_finish_early) ... ok
+test_plan_required (test_agent.AgentTests.test_plan_required) ... ok
+test_static_validation (test_agent.AgentTests.test_static_validation) ... ok
+test_symlink (test_agent.AgentTests.test_symlink) ... ok
+test_home (test_web.WebTests.test_home) ... ok
+test_start_rejects_missing_fields (test_web.WebTests.test_start_rejects_missing_fields) ... ok
+test_status (test_web.WebTests.test_status) ... ok
+test_status_requires_token (test_web.WebTests.test_status_requires_token) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.522s
+
+OK
+
+Browser demo integration (simulated DOM; not visual QA):
+PASS: blocks missing architecture inputs
+PASS: loads sample, generates five files and validates
+PASS: source file selection
+PASS: ZIP export generated
+PASS: cancellation
+PASS: ZIP integrity and expected seven entries
+test_crud (test_repository.TestRepository.test_crud) ... ok
+test_invalid (test_repository.TestRepository.test_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
+PASS: generated repository unit tests
+PASS: GET (empty)
+PASS: POST (create)
+PASS: GET (list)
+PASS: PATCH (complete)
+PASS: DELETE
+PASS: invalid title rejected
+PASS: unknown task rejected
+
+Hosted worker syntax:
+PASS
+
+NOT RUN: live DeepSeek API, Windows executable build/launch, real browser rendering, hosted publication.

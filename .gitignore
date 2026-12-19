@@ -1,0 +1,27 @@
+# Python build artifacts and virtual environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.spec
+.pytest_cache/
+.coverage
+# Credentials, run outputs and local artifacts
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+project-*/
+generated-project/
+GeneratedProjects/
+*.db
+*.sqlite
+*.log
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
